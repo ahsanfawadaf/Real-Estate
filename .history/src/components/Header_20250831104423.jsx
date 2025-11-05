@@ -1,0 +1,27 @@
+import React from 'react'
+import Navbar from './Navbar'
+const Header = () => {
+  return (
+    <div className='min-h-screen bg-cover bg-center flex items-center w-full overflow-hidden' style={{backgroundImage: "url('/header_img.png')"}} id='Header'>
+
+
+
+      <Navbar/>
+      <div className='container mx-auto text-center px-6 py-4 md:px-20 lg:px-32 text-white'>
+        <h2 className='text-5xl sm:text-6xl md:text-[82px] font-semibold max-w-3xl inline-block pt-10'>Explore homes that fit your dreams</h2>
+
+        <div className='space-x-6 pt-10'>
+          <a href="" class name {
+            constructor(parameters) {
+              
+            }
+          }>Projects</a>
+          <a href="">Contact Us</a>
+        </div>
+      </div>
+      
+    </div>
+  )
+}
+
+export default Header

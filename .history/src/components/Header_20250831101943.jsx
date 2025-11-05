@@ -1,0 +1,18 @@
+import React from 'react'
+import Navbar from './Navbar'
+const Header = () => {
+  return (
+    <div className='min-h-screen bg-cover bg-center flex items-center w-full overflow-hidden' style={{backgroundImage: "url('/header_img.png')"}} id='Header'>
+
+
+
+      <Navbar/>
+
+      <div>
+        <h1 >0<h1>
+      </div>
+    </div>
+  )
+}
+
+export default Header

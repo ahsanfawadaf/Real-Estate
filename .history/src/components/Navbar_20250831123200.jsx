@@ -1,0 +1,38 @@
+import React from 'react'
+import {assets} from '../assets/assets'
+const Navbar = () => {
+  return (
+     <div  className='top-0 left-0 w-full absolute z-10'>
+        <div className='mx-auto  container flex justify-between items-center px-6 py-4 md:px-20 lg:px-32 bg-transparent '>
+
+             <img src={assets.logo} alt="" />
+         
+             <ul className='hidden md:flex gap-8 text-white'>
+             <a href="#Header" className='cursor-pointer hover:text-blue-500'>Home</a>
+             <a href="#Header" className='cursor-pointer hover:text-blue-500'>About</a>
+             <a href="#Header" className='cursor-pointer hover:text-blue-500'>Projects</a>
+             <a href="#Header" className='cursor-pointer hover:text-blue-500'>Testimonials</a>
+             </ul>
+             
+             <button className='hidden md:block bg-white px-8 py-2 rounded-full'>Sign up</button>
+        
+             <img src={assets.menu_icon} className='md:hidden w-7' alt="" />
+        </div>
+        
+        {/* -------mobile-menu-------- */}
+
+        <div>
+
+             <ul>
+
+
+              
+             </ul>
+
+
+        </div>
+    </div>
+  )
+}
+
+export default Navbar

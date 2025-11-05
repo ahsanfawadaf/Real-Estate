@@ -1,0 +1,47 @@
+import React from 'react'
+
+const Contact = () => {
+  return (
+    <div className='w-full container mx-auto py-20 lg:px-32 px-6 overflow-hidden' id='Contact'>
+
+          
+         <h1 className='text-2xl sm:text-4xl font-bold text-center mb-2'>Contact<span className='underline underline-offset-4 decoration-1 under font-light'>With Us</span></h1>
+         <p className='text-gray-500 max-w-80 text-center mx-auto  mb-8'>Ready to Make a Move? Let’s Build Your Future Together</p>
+        
+        <form className='max-w-2xl mx-auto pt-8 text-gray-600'>
+
+              <div className='flex flex-wrap '>
+                   
+                  <div className=' w-full md:w-1/2 text-left'>
+                    Your Name
+                    <input name='Name' className='w-full border  border-gray-500 rounded px-4 py-2 mt-2' type="text" placeholder='Your Name' required />
+                  </div>
+
+                  <div className=' w-full md:w-1/2 text-left'>
+                    Your Email
+                    <input name='Email' className='w-full rounded border border-gray-500 px-4 py-2 mt-2 md:pl-4' type="email" placeholder='Your Email' required />
+                  </div>
+                
+                
+                
+                
+              </div> 
+
+
+
+        
+        
+        
+        
+        </form>
+          
+
+
+
+
+
+    </div>
+  )
+}
+
+export default Contact
